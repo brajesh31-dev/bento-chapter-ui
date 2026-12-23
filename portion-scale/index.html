@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portion Scale · Bento Chapter UI</title><link rel="stylesheet" href="portion-scale.css"></head><body>
+<main class="page"><bento-portion-scale class="scale"><header><div class="mark">02<br><small>計量</small></div><div><p class="kicker">BENTO CHAPTER / QUANTITY</p><h1>A little more, please.</h1><p>Scale the same recipe to fit the table.</p></div></header>
+<form id="portion-form"><div class="counter"><button type="button" data-step="-1" aria-label="One fewer serving">−</button><div><output for="servings" class="quantity" aria-live="polite">2</output><span class="tiny">SERVINGS</span></div><button type="button" data-step="1" aria-label="One more serving">+</button></div>
+<label for="servings" class="range-label">Number of servings <span>1–8</span></label><input id="servings" name="servings" type="range" min="1" max="8" step="1" value="2">
+<div class="scene" aria-label="Illustrated ingredient quantities">
+<img src="mise-en-place.webp" alt="" width="1536" height="1024">
+<div class="ticket rice"><span>Rice</span><strong data-ingredient="rice">160 g</strong><i aria-hidden="true"></i></div>
+<div class="ticket mushroom"><span>Shiitake</span><strong data-ingredient="mushroom">100 g</strong><i aria-hidden="true"></i></div>
+<div class="ticket scallion"><span>Scallion</span><strong data-ingredient="scallion">20 g</strong><i aria-hidden="true"></i></div>
+</div>
+<div class="foot"><p role="status" class="summary">2 servings · 280 g total</p><button type="reset">Reset recipe</button></div></form>
+<footer>Base recipe: 80g rice, 50g shiitake and 10g scallion per serving.</footer></bento-portion-scale></main><script type="module" src="portion-scale.js"></script></body></html>
