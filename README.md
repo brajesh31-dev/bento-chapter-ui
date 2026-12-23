@@ -7,6 +7,8 @@ A cooking-manga component collection for web developers. Each component does a r
 ## First chapter
 - [Box Reveal](box-reveal/): accessible expandable details with a reversible bento lid.
 
+- [Portion Scale](portion-scale/): illustrated serving-size calculator.
+
 ## Local preview
 
 Run `python3 -m http.server 8080` from this folder, then visit `http://localhost:8080`. Open individual demos or use the gallery. Registry staging and publication are deferred.
