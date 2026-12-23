@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pantry Chips · Bento Chapter</title><link rel="stylesheet" href="pantry-chips.css"></head><body><main class="page"><bento-pantry-chips>
+<header><span class="chapter">03 · 台所</span><h1>Look in the pantry.</h1><p>Pick the ingredients you have. Find recipes that use all the selected ingredients.</p></header>
+<form class="pantry"><fieldset><legend>Available ingredients</legend><div class="ingredient-grid">
+<label><input type="checkbox" name="ingredient" value="edamame"><span class="tile"><img src="edamame.webp" alt="" width="768" height="512"><span class="label-text">Edamame<span class="stamp" aria-hidden="true">✓</span></span></span></label>
+<label><input type="checkbox" name="ingredient" value="rice"><span class="tile"><img src="rice.webp" alt="" width="768" height="512"><span class="label-text">Rice<span class="stamp" aria-hidden="true">✓</span></span></span></label>
+<label><input type="checkbox" name="ingredient" value="tofu"><span class="tile"><img src="tofu.webp" alt="" width="768" height="512"><span class="label-text">Tofu<span class="stamp" aria-hidden="true">✓</span></span></span></label>
+<label><input type="checkbox" name="ingredient" value="shiitake"><span class="tile"><img src="shiitake.webp" alt="" width="768" height="512"><span class="label-text">Shiitake<span class="stamp" aria-hidden="true">✓</span></span></span></label>
+</div></fieldset>
+<div class="receipt"><div class="receipt-head"><span>RECIPE SLIPS</span><button type="reset">Clear picks</button></div><p class="status" role="status">5 recipes · no filters</p><ul class="recipes">
+<li data-ingredients="edamame rice"><strong>Green rice bowl</strong><span>Edamame · rice</span></li>
+<li data-ingredients="tofu shiitake"><strong>Mushroom tofu</strong><span>Tofu · shiitake</span></li>
+<li data-ingredients="rice tofu"><strong>Golden bento</strong><span>Rice · tofu</span></li>
+<li data-ingredients="rice shiitake"><strong>Shiitake rice</strong><span>Rice · shiitake</span></li>
+<li data-ingredients="edamame tofu shiitake"><strong>Garden skillet</strong><span>Edamame · tofu · shiitake</span></li>
+</ul><p class="empty" hidden>No recipe uses all those ingredients. Untick one to broaden the list.</p></div></form><footer>Local recipe examples only · no network connection</footer></bento-pantry-chips></main><script type="module" src="pantry-chips.js"></script></body></html>
