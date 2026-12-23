@@ -1,0 +1,1 @@
+Original three-panel cooking-manga strip generated for Bento Chapter UI with OpenAI image generation, depicting rice rinsing, mushroom cooking and serving. Production WebP uses a continuous image strip for reversible motion. No third-party characters, external imagery or audio.

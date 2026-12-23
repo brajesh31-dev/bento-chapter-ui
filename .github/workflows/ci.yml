@@ -21,15 +21,11 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npm run check
       - run: npm test
-      - run: npm pack ./box-reveal ./portion-scale --ignore-scripts
-      - run: npm install --prefix /tmp/bento-package-check --offline --ignore-scripts --no-audit --no-fund "${PWD}/brajesh31-dev-bento-box-reveal-0.1.0.tgz" "${PWD}/brajesh31-dev-bento-portion-scale-0.1.0.tgz"
+      - run: npm run pack:test
       - name: Verify live gallery filters and iframe behavior
         run: node tools/verify-gallery.cjs
       - name: Assemble verified static site
-        run: |
-          mkdir _site
-          cp index.html gallery.css gallery.js _site/
-          cp -R box-reveal portion-scale _site/
+        run: npm run pages:build
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:
           path: _site
