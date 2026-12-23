@@ -9,6 +9,10 @@ A cooking-manga component collection for web developers. Each component does a r
 
 - [Portion Scale](portion-scale/): illustrated serving-size calculator.
 
+- [Pantry Chips](pantry-chips/): native ingredient multiselect and recipe filtering.
+
+- [Recipe Tabs](recipe-tabs/): keyboard stage tabs with a continuous manga strip.
+
 ## Local preview
 
 Run `python3 -m http.server 8080` from this folder, then visit `http://localhost:8080`. Open individual demos or use the gallery. Registry staging and publication are deferred.
