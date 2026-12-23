@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Recipe Tabs · Bento Chapter</title><link rel="stylesheet" href="recipe-tabs.css"></head><body><main class="page"><bento-recipe-tabs data-stage="0"><header><p class="kicker">BENTO CHAPTER / 04 · RECIPE TABS</p><h1>Three little moments.</h1><p>Read the recipe one stage at a time.</p></header>
+<div class="chapter-track" role="tablist" aria-label="Cooking stages">
+<button type="button" id="tab-rinse" role="tab" aria-selected="true" aria-controls="stage-rinse" tabindex="0"><span>01</span> Rinse</button>
+<button type="button" id="tab-cook" role="tab" aria-selected="false" aria-controls="stage-cook" tabindex="-1"><span>02</span> Cook</button>
+<button type="button" id="tab-rest" role="tab" aria-selected="false" aria-controls="stage-rest" tabindex="-1"><span>03</span> Rest</button>
+</div>
+<div class="frame"><div class="strip" aria-hidden="true"><img src="recipe-strip.webp" alt="" width="2172" height="724"></div><div class="frame-count" aria-hidden="true"><span class="number">01</span> / 03</div></div>
+<div class="panels">
+<section id="stage-rinse" role="tabpanel" aria-labelledby="tab-rinse" tabindex="0"><h2>Rinse until clear</h2><p>Rinse the rice gently in a bowl of cold water, then drain. Keep the grains intact.</p></section>
+<section id="stage-cook" role="tabpanel" aria-labelledby="tab-cook" tabindex="0" hidden><h2>Simmer with shiitake</h2><p>Add soaked sliced mushrooms to the rice and its measured cooking water. Cover and cook according to the rice's instructions.</p></section>
+<section id="stage-rest" role="tabpanel" aria-labelledby="tab-rest" tabindex="0" hidden><h2>Rest, then serve</h2><p>Let the covered pot rest off the heat, then fluff gently and garnish.</p></section>
+</div><div class="turns"><button type="button" data-turn="-1" disabled>← Previous</button><button type="button" data-turn="1">Next →</button></div>
+<footer>Use arrow keys, Home or End while focused on a stage tab.</footer></bento-recipe-tabs></main><script type="module" src="recipe-tabs.js"></script></body></html>
