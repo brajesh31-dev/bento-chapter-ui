@@ -1,0 +1,1 @@
+Original ink-and-watercolor pantry bowls generated for Bento Chapter UI using OpenAI image generation. Four distinct ingredient illustrations cut from a purpose-designed four-panel image and converted to WebP. No outside artwork, characters, branding, or audio.
