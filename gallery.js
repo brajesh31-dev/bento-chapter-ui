@@ -1,0 +1,3 @@
+const search=document.querySelector('#search'),reset=document.querySelector('#reset'),count=document.querySelector('#count'),cards=[...document.querySelectorAll('[data-search]')],empty=document.querySelector('#empty');
+function filter(){const words=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);let visible=0;for(const card of cards){card.hidden=!words.every(word=>card.dataset.search.includes(word));if(!card.hidden)visible++;}count.textContent=visible+' component'+(visible===1?'':'s');empty.hidden=visible>0;}
+search.addEventListener('input',filter);reset.addEventListener('click',()=>{search.value='';filter();search.focus()});filter();

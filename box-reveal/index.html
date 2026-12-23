@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Box Reveal · Bento Chapter UI</title><link rel="stylesheet" href="./box-reveal.css"></head>
+<body><main class="page"><bento-box-reveal class="box" data-state="closed">
+<header class="intro"><div class="stamp">第 <span>01</span> 話</div><div><p class="eyebrow">BENTO CHAPTER / DISCLOSURE</p><h1>What's for lunch?</h1><p class="sub">Lift the lacquer lid to reveal the details.</p></div></header>
+<button class="box-trigger" type="button" aria-expanded="false" aria-controls="box-contents" aria-label="Reveal lunch details">
+<span class="stage" aria-hidden="true"><img class="meal" src="open-box.webp" alt="" width="1536" height="1024"><img class="lid" src="closed-box.webp" alt="" width="1536" height="1024"><span class="action-tag">LIFT <span>↗</span></span><span class="burst">いただきます!</span></span>
+<span class="bar"><span class="state-label">Open the box</span><span class="icon" aria-hidden="true">+</span></span>
+</button>
+<div class="contents" id="box-contents" hidden><p class="edition">TODAY'S BENTO · 4 COMPARTMENTS</p><ul><li><span>01</span> Umeboshi rice</li><li><span>02</span> Tamagoyaki</li><li><span>03</span> Edamame</li><li><span>04</span> Grilled salmon</li></ul><p class="caption">The menu is available only while the disclosure is open. Press Escape to close and return to the lid.</p></div>
+<footer>CHAPTER 01 <span> / </span> An accessible disclosure, told through a kitchen prop.</footer>
+</bento-box-reveal></main><script type="module" src="./box-reveal.js"></script></body></html>

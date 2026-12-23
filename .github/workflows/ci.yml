@@ -1,0 +1,23 @@
+name: Component verification
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run check
+      - run: npm test
+      - run: npm pack ./box-reveal --ignore-scripts
+      - run: npm install --prefix /tmp/bento-package-check --offline --ignore-scripts --no-audit --no-fund "${PWD}/brajesh31-dev-bento-box-reveal-0.1.0.tgz"
