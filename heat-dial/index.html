@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heat Dial · Bento Chapter</title><link rel="stylesheet" href="heat-dial.css"></head><body><main class="page"><bento-heat-dial data-level="0">
+<header><p class="kicker">BENTO CHAPTER / 05 · DIAL</p><h1>Just a little heat.</h1><p>A simulated cooking preference, not a device control.</p></header>
+<form><div class="stove"><img src="enamel-stove.webp" alt="" width="1536" height="1024">
+<svg class="flame" viewBox="0 0 340 150" aria-hidden="true"><path fill="#bc3d25" stroke="#532c25" stroke-width="4" d="M12 116Q-4 77 36 47Q29 86 60 84Q71 73 86 34Q111 57 114 82Q139 58 155 11Q191 58 191 83Q213 74 242 25Q269 57 264 85Q296 72 302 47Q342 82 328 116Q316 141 170 145Q35 141 12 116Z"/><path fill="#efad43" stroke="#782e25" stroke-width="3" d="M46 122Q45 96 76 89Q75 111 104 111Q128 88 154 53Q180 87 174 113Q209 99 233 75Q253 103 251 115Q282 109 301 96Q306 137 173 138Q63 137 46 122Z"/></svg>
+<div class="knob" title="Drag the illustrated knob" aria-hidden="true"><span class="needle"></span></div><div class="label-stamp" aria-hidden="true"><span class="level-number">0</span><span>HEAT</span></div></div>
+<div class="readout"><div><output for="heat" class="name">Off</output><span class="hint">SIMULATED LEVEL</span></div><label class="mute"><input type="checkbox" class="sound"> Dial click</label></div>
+<label for="heat" class="range-label">Heat preference <span>0–4</span></label><input id="heat" name="heat" type="range" value="0" min="0" max="4" step="1" aria-valuetext="Off">
+<div class="marks" aria-hidden="true"><span>Off</span><span>Low</span><span>Warm</span><span>Medium</span><span>High</span></div>
+<div class="controls"><button type="button" data-step="-1" disabled>− Lower</button><button type="reset">Reset</button><button type="button" data-step="1">Raise +</button></div></form>
+<footer>Drag or tap the illustrated dial, use the range, or use the step buttons. Sound is optional and silent by default.</footer></bento-heat-dial></main><script type="module" src="heat-dial.js"></script></body></html>
