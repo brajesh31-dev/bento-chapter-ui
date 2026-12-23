@@ -1,0 +1,8 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),{pathToFileURL}=require('node:url'),path=require('node:path');
+(async()=>{const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||undefined,args:['--no-sandbox','--allow-file-access-from-files']});try{
+for(const width of [1140,390,320]){const p=await b.newPage({viewport:{width,height:900}});await p.goto(pathToFileURL(path.resolve(__dirname,'../index.html')).href);assert.equal(await p.locator('article:visible').count(),2);
+const search=p.getByRole('searchbox',{name:'Find a component'});await search.fill('quantity');assert.equal(await p.locator('article:visible').count(),1);assert.equal(await p.locator('article:visible h2').textContent(),'Portion Scale');
+const frame=p.frameLocator('iframe[title="Portion Scale live interactive demo"]');await frame.getByRole('button',{name:'One more serving'}).click();assert.equal(await frame.locator('.quantity').textContent(),'3');
+await search.fill('not found xyz');assert.equal(await p.locator('article:visible').count(),0);assert.equal(await p.locator('#empty').isVisible(),true);await p.getByRole('button',{name:'Clear'}).click();assert.equal(await p.locator('article:visible').count(),2);
+const box=p.frameLocator('iframe[title="Box Reveal live interactive demo"]');await box.getByRole('button',{name:'Reveal lunch details'}).click();assert.equal(await box.locator('#box-contents').isVisible(),true);assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);await p.close();console.log('Gallery PASS',width);} 
+}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1});

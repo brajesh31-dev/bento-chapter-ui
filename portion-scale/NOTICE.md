@@ -1,0 +1,1 @@
+Original ink-and-watercolor image prepared for this project using OpenAI image generation: overhead rice, shiitake, scallion bowls and wooden spoon on butter paper. Converted to WebP for production. No third-party imagery or audio.
