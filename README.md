@@ -13,6 +13,10 @@ A cooking-manga component collection for web developers. Each component does a r
 
 - [Recipe Tabs](recipe-tabs/): keyboard stage tabs with a continuous manga strip.
 
+- [Heat Dial](heat-dial/): local preference range, draggable dial and optional generated sound.
+
+- [Prep Queue](prep-queue/): illustrated reorderable task cards with undo.
+
 ## Local preview
 
 Run `python3 -m http.server 8080` from this folder, then visit `http://localhost:8080`. Open individual demos or use the gallery. Registry staging and publication are deferred.
