@@ -1,0 +1,1 @@
+Original cream-and-vermilion enamel stove illustration generated with OpenAI image generation for Bento Chapter UI. The animated flame and needle are local CSS/SVG effects; optional click sound is procedural WebAudio synthesis. No third-party media or external requests.
